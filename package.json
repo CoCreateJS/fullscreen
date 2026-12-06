@@ -1,16 +1,15 @@
 {
   "name": "@cocreate/fullscreen",
   "version": "3.0.0",
-  "description": "Toggle any html element to view in fullscreen mode. Easy configuration and targeting using the fullscreen and target attribute.",
+  "description": "Declarative browser component for entering and exiting fullscreen on a selected element through HTML attributes or JavaScript.",
   "keywords": [
+    "javascript",
+    "browser",
     "fullscreen",
-    "low-code",
-    "realtime",
-    "realtime-framework",
-    "collaboration",
-    "shared-editing",
-    "html5-framework",
-    "javascript-framework"
+    "html",
+    "dom",
+    "user-interface",
+    "cocreatejs"
   ],
   "publishConfig": {
     "access": "public"
