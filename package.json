@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/fullscreen",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Declarative browser component for entering and exiting fullscreen on a selected element through HTML attributes or JavaScript.",
   "keywords": [
     "javascript",

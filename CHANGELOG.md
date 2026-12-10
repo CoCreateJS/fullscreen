@@ -1,3 +1,10 @@
+## [3.0.2](https://github.com/CoCreateJS/fullscreen/compare/v3.0.1...v3.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* update CoCreate dependency ranges ([d95fd39](https://github.com/CoCreateJS/fullscreen/commit/d95fd397d0049ac74c7f44ce71152143656c713b))
+
 ## [3.0.1](https://github.com/CoCreateJS/fullscreen/compare/v3.0.0...v3.0.1) (2026-12-10)
 
 
