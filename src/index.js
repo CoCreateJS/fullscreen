@@ -24,7 +24,7 @@ function initElements(elements) {
 				if (element.hasAttribute("fullscreen-query")) {
 					target = queryElements({
 						element,
-						prefix: "fullscreen"
+						prefix: "fullscreen-"
 					})[0];
 				}
 
